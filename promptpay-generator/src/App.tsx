@@ -8,7 +8,7 @@ export default function App() {
   const [amount, setAmount] = useState('')
   const [error, setError] = useState('')
   const [qr, setQr] = useState('')
-  const [payload, setPayload] = useState('')
+  // const [payload, setPayload] = useState('')
   const [info, setInfo] = useState('')
 
   async function submit(e: SubmitEvent<HTMLFormElement>) {
@@ -26,7 +26,7 @@ export default function App() {
       const text = generatePayload(t.target, a.amount ? { amount: a.amount } : {})
       const img = await QRCode.toDataURL(text, { margin: 2, width: 640 })
 
-      setPayload(text)
+      // setPayload(text)
       setQr(img)
       setInfo(
         a.amount
